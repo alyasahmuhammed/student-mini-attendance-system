@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Attendance Management System</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f2f2f2; padding: 20px; }
+        h1 { text-align: center; }
+        input, select, button { padding: 8px; margin: 5px 0; width: 100%; }
+        .box { background: white; padding: 15px; margin-bottom: 20px; border-radius: 5px; }
+    </style>
+</head>
+<body>
+
+    <h1>Student Attendance Management System</h1>
+
+    <div class="box">
+        <h2>Add Student</h2>
+        <input type="text" id="name" placeholder="Student Name">
+        <input type="text" id="roll" placeholder="Roll Number">
+        <button onclick="addStudent()">Add Student</button>
+    </div>
+
+    <div class="box">
+        <h2>Mark Attendance</h2>
+        <input type="text" id="studentId" placeholder="Student ID">
+        <select id="status">
+            <option>Present</option>
+            <option>Absent</option>
+        </select>
+        <button onclick="markAttendance()">Mark Attendance</button>
+    </div>
+
+    <div class="box">
+        <h2>Attendance Records</h2>
+        <ul id="records"></ul>
+    </div>
+
+    <!-- THIS CONNECTS YOUR JS FILE -->
+    <script src="script.js"></script>
+</body>
+</html>
